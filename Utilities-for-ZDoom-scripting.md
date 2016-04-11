@@ -8,6 +8,7 @@ Engine information
 
 ### IsZandronum
 `bool IsZandronum()`
+
 Returns true if the mod is being played in Zandronum.
 
 Examples:
@@ -17,6 +18,11 @@ Examples:
 	else
 		// Use ZDoom 2.7.1 features
 		
+### IsOpenGL
+`bool IsOpenGL()`
+
+Returns true if the OpenGL renderer is being used, false if software.
+
 ### ScreenWidth
 `int ScreenWidth()`
 
