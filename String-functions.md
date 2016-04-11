@@ -120,7 +120,7 @@ Converts the uppercase string to lowercase (only for ASCII letters, others will 
 	
 Examples:
 
-	str uppercase = StrToUpper("big as my d*ck"); // lowercase = "BIG AS MY D*CK"
+	str uppercase = StrToUpper("big as my d*ck"); // uppercase = "BIG AS MY D*CK"
 
 ### StrIsEmpty
 `bool StrIsEmpty(str s)`
