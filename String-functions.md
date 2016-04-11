@@ -124,7 +124,7 @@ Examples:
 
 ### StrIsEmpty
 `bool StrIsEmpty(str s)`
-Returns `true` if the string is empty, `false` in other cases. Remember, the newly created string in a way like this: `str test;` may not be empty!
+Returns `true` if the string is empty, `false` in other cases. Remember, the newly created string in a way like this: `str test;` may contain some unwanted information. To avoid this, type `str test = "";`
 
 Examples:
 
