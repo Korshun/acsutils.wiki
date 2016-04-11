@@ -52,19 +52,19 @@ Examples:
 	SetInventory("IsReloading", 0); // Set the "IsReloading" flag to 0.
 	
 ### SetActorInventory
-`void SetActorInventory(int tid, str item, int amount)`
+`void SetActorInventory(actor tid, str item, int amount)`
 Sets the amount of inventory items in the given actor's inventory.
 
 **Needs examples**
 
 ### ClearHudMessage
-`void ClearHudMessage(int id)`
+`void ClearHudMessage(hid id)`
 Removes the hud message with the given id.
 
 **Needs examples**
 
 ### PlayerName
-`str PlayerName(int player)`
+`str PlayerName(player player)`
 Returns the name of the specified player.
 
 Examples:
