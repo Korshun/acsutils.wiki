@@ -3,8 +3,8 @@ Constants
 
 `int MAX_PLAYERS` - maximum amount of players in Zandronum multiplayer.
 
-Functions
----------
+Engine information
+------------------
 
 ### IsZandronum
 `bool IsZandronum()`
@@ -17,6 +17,23 @@ Examples:
 	else
 		// Use ZDoom 2.7.1 features
 		
+### ScreenWidth
+`int ScreenWidth()`
+
+Returns the current video mode's horizontal resolution in pixels.
+
+### ScreenHeight
+`int ScreenHeight()`
+
+Returns the current video mode's vertical resolution in pixels.
+
+### AspectRatio
+`fixed AspectRatio()`
+
+Returns the aspect ratio of the current video mode **as a fixed-point number**.
+
+Utilities
+---------
 
 ### SetInventory
 `void SetInventory(str item, int amount)`
@@ -67,3 +84,4 @@ Examples:
 ### ActivatorIsPlayer
 `bool ActivatorIsPlayer()`
 Returns true if the activator is a player.
+
