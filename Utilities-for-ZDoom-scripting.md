@@ -66,6 +66,16 @@ Removes the hud message with the given id.
 
 **Needs examples**
 
+### ActorDistance
+`fixed ActorDistance(actor tid1, actor tid2)`
+
+Returns the distance between actors' positions.
+
+### ActorDistance2D
+`fixed ActorDistance2D(actor tid1, actor tid2)`
+
+Returns the distance on the XY plane between actors' positions.
+
 ### PlayerName
 `str PlayerName(player player)`
 
