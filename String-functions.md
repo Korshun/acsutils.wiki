@@ -17,12 +17,11 @@ Examples:
 
 	str a = "hello";
 	str b = "hello1";
-	str c = "hello";
-	bool exp1 = StrEquals(a, b); // exp1 = false
-	bool exp2 = StrEquals(a, c); // exp2 = true
+	bool exp1 = StrEquals(a, "hello"); // exp1 = false
+	bool exp2 = StrEquals(b, "hello"); // exp2 = true
 
-### StrSub
-`int StrSub(str a, str b)`
+### StrFind
+`int StrFind(str a, str b)`
 
 Looks for the substring **b** in the string **a**. If the string was found, the function will return the position of the beginning of the first detected substring. If impossible or there's no matching substring, -1 will be returned.
 
@@ -30,23 +29,18 @@ Examples:
 
 	str a = "aaabcdddd";
 	str b = "aaaaaaaaa";
-	str sub = "abc";
-	int as = StrSub(a, sub); // as = 2
-				 // a a **a b c** d d d d
-				 // 0 1 **2 3 4** 5 6 7 8
+	int as = StrFind(a, sub); // as = 2, substring's position is [**2**..4].
+	int bs = StrFind(b, sub); // bs = -1, the substring wasn't found.
 
-	int bs = StrSub(b, sub); // bs = -1, the substring wasn't found.
-
-### StrSubCut
-`str StrSubCut(str a, str b)`
+### StrSub
+`str StrSub(str a, str b)`
 
 Cuts the substring **b** from the string **a** and returns the resulting string.
 
 Examples:
 
 	str a = "000abc111";
-	str b = "abc";
-	str c = StrCut(a, b); // c = "000111"
+	str b = StrSub(a, "abc"); // b = "000111"
 
 ### StrCut
 `str StrCut(str s, int l, int r)`
@@ -102,3 +96,39 @@ Examples:
 	str name = PlayerName(0); // For example, name = "\cgThe_\cjPlayer"
 	str nameclean = StrStripColorCodes(name); // nameclean = "The_Player"
 	
+### StrReverse
+`str StrReverse(str s)`
+Reverses the string and returns it.
+
+Examples:
+
+	str test = "Hello";
+	str test_reversed = StrReverse(test); // test_reversed = "olleH"
+
+### StrToLower
+`str StrToLower(str s)`
+Converts the lowercase string to uppercase (only for ASCII letters, others will be ignored).
+	
+Examples:
+
+	str lowercase = StrToLower("ABcDeFG"); // lowercase = "abcdefg"
+
+
+### StrToUpper
+`str StrToUpper(str s)`
+Converts the uppercase string to lowercase (only for ASCII letters, others will be ignored).
+	
+Examples:
+
+	str uppercase = StrToUpper("big as my d*ck"); // lowercase = "BIG AS MY D*CK"
+
+### StrIsEmpty
+`bool StrIsEmpty(str s)`
+Returns `true` if the string is empty, `false` in other cases. Remember, the newly created string in a way like this: `str test;` may not be empty!
+
+Examples:
+
+	str empty = ""; // an empty string.
+	str nonempty = "hello"; // a non-empty string.
+	bool exp1 = StrIsEmpty(empty); // exp1 = true
+	bool exp2 = StrIsEmpty(nonempty); // exp2 = false
