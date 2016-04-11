@@ -43,6 +43,7 @@ Utilities
 
 ### SetInventory
 `void SetInventory(str item, int amount)`
+
 Sets the amount of inventory items of type `item`
 in activator's inventory to be equal to `amount`.
 
@@ -53,18 +54,21 @@ Examples:
 	
 ### SetActorInventory
 `void SetActorInventory(actor tid, str item, int amount)`
+
 Sets the amount of inventory items in the given actor's inventory.
 
 **Needs examples**
 
 ### ClearHudMessage
 `void ClearHudMessage(hid id)`
+
 Removes the hud message with the given id.
 
 **Needs examples**
 
 ### PlayerName
 `str PlayerName(player player)`
+
 Returns the name of the specified player.
 
 Examples:
@@ -76,6 +80,7 @@ Examples:
 
 ### ActivatorName
 `str ActivatorName()`
+
 If the activator is not a player, returns his DECORATE actor name.
 
 If the activator is a player, returns the player's name.
