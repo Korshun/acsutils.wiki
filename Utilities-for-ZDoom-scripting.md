@@ -89,5 +89,6 @@ Examples:
 
 ### ActivatorIsPlayer
 `bool ActivatorIsPlayer()`
+
 Returns true if the activator is a player.
 
