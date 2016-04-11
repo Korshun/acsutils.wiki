@@ -1,5 +1,6 @@
 ### StrAdd
 `str StdAdd(str a, str b)`
+
 Joins two strings together and returns the result. Simplified variant of `StrParam(...)`.
 
 Examples:
@@ -22,6 +23,7 @@ Examples:
 
 ### StrSub
 `int StrSub(str a, str b)`
+
 Looks for the substring **b** in the string **a**. If the string was found, the function will return the position of the beginning of the first detected substring. If impossible or there's no matching substring, -1 will be returned.
 
 Examples:
@@ -37,6 +39,7 @@ Examples:
 
 ### StrSubCut
 `str StrSubCut(str a, str b)`
+
 Cuts the substring **b** from the string **a** and returns the resulting string.
 
 Examples:
@@ -47,6 +50,7 @@ Examples:
 
 ### StrCut
 `str StrCut(str s, int l, int r)`
+
 Removes the substring `s[l..r]` from the string **s** and returns the result.
 
 Examples:
@@ -56,6 +60,7 @@ Examples:
 
 ### StrSlice
 `str StrSlice(str s, int l, int r)`
+
 Copies the substring `s[l..r]` from the string **s** and returns it.
 
 Examples:
@@ -65,6 +70,7 @@ Examples:
 
 ### IsAscii
 `bool IsAscii(str s)`
+
 Checks if string **s** contains only ASCII symbols. Returns `true` if yes, returns `false` if it contains non-ASCII symbols.
 
 Examples:
@@ -76,6 +82,7 @@ Examples:
 
 ### StrHasColorCodes
 `bool StrHasColorCodes(str s)`
+
 Checks if string **s** has color codes (like /ca, /cb, /cg etc.). Returns `true` if yes, `false` otherwise. This is mostly used for player names.
 
 Examples:
@@ -87,6 +94,7 @@ Examples:
 
 ### StrStripColorCodes
 `str StrStripColorCodes(str s)`
+
 Removes the color codes from the given string **s**. 
 
 Examples:
