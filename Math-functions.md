@@ -1,11 +1,13 @@
 Math functions
 ==============
 
+
 Implementations of functions missing from Zandronum
 ---------------------------------------------------
 
-### `int zan_Sqrt(int number)`
-[ZDoom Wiki](http://zdoom.org/wiki/Sqrt)
+These functions are available in ZDoom 2.7.1, but not in Zandronum. acsutils provides an alternate implementation of them that works in Zandronum.
+
+* [sqrt](http://zdoom.org/wiki/Sqrt) - `int zan_Sqrt(int number)`
 
 
 Constants
